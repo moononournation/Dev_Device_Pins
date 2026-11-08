@@ -26,6 +26,7 @@
 #define SPI_SCK 7
 #define SPI_MOSI 6
 #define SPI_MISO 5
+#define SPI_SPEED 40000000UL
 
 // SD card
 #define SD_SUPPORTED
@@ -35,9 +36,9 @@
 #define GFX_SUPPORTED
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 22
-Arduino_DataBus *bus = new Arduino_HWSPI(15 /* DC */, 14 /* CS */, 7 /* SCK */, 6 /* MOSI */, 5 /* MISO */);
+Arduino_DataBus *bus = new Arduino_HWSPI(15 /* DC */, 14 /* CS */, SPI_SCK, SPI_MOSI, SPI_MISO);
 Arduino_ST7789 *gfx = new Arduino_ST7789(bus, 21 /* RST */, 1 /* rotation */, true /* IPS */, 172 /* width */, 320 /* height */, 34 /* col offset 1 */, 0 /* row offset 1 */, 34 /* col offset 2 */, 0 /* row offset 2 */);
-#define GFX_SPEED 80000000UL
+#define GFX_SPEED SPI_SPEED
 
 // NeoPixel
 #define NEOPIXEL_SUPPORTED

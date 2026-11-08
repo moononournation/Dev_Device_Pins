@@ -49,6 +49,7 @@
 // #define SPI_SCK 99
 // #define SPI_MOSI 99
 // #define SPI_MISO 99
+// #define SPI_SPEED 40000000UL
 
 // SD card
 // #define SD_SUPPORTED
@@ -76,7 +77,7 @@
 // Arduino_DataBus *bus = new Arduino_HWSPI(99 /* DC */, -1 /* CS */, 99 /* SCK */, 99 /* MOSI */, 99 /* MISO */);
 // Arduino_ILI9341 *gfx = new Arduino_ILI9341(bus, -1 /* RST */, 0 /* rotation */);
 // #define CANVAS_PREFERRED
-// #define GFX_SPEED 40000000UL
+// #define GFX_SPEED 40000000UL // or SPI_SPEED
 
 // Camera
 // #define CAMERA_SUPPORTED

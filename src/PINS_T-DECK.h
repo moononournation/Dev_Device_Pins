@@ -30,6 +30,7 @@
 #define SPI_SCK 40
 #define SPI_MOSI 41
 #define SPI_MISO 38
+#define SPI_SPEED 40000000UL
 
 // SD card
 #define SD_SUPPORTED
@@ -49,7 +50,7 @@
 #define GFX_CS 12
 Arduino_DataBus *bus = new Arduino_HWSPI(11 /* DC */, GFX_CS, SPI_SCK, SPI_MOSI, SPI_MISO);
 Arduino_ST7789 *gfx = new Arduino_ST7789(bus, GFX_NOT_DEFINED /* RST */, 1 /* rotation */, true /* IPS */);
-#define GFX_SPEED 80000000UL
+#define GFX_SPEED SPI_SPEED
 
 // I2C
 #define I2C_SUPPORTED
