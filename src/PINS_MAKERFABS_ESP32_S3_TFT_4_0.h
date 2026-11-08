@@ -35,19 +35,11 @@
 // #define BAT_ADC 99
 // #define BAT_ADC_EN 99
 
-// SPI
-// #define SPI_SHARED
-// #define SPI_SCK 99
-// #define SPI_MOSI 99
-// #define SPI_MISO 99
-
 // SD card
 #define SD_SUPPORTED
 #define SD_SCK 12
 #define SD_MOSI 11 // CMD
 #define SD_MISO 13 // D0
-// #define SD_D1 99
-// #define SD_D2 99
 #define SD_CS 10 // D3
 
 // Display
