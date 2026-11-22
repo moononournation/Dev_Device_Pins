@@ -8,6 +8,10 @@
 #if !ARDUINO_USB_CDC_ON_BOOT
 #error "Please select USB CDC On Boot: Enabled"
 #endif
+// Check if selected right PSRAM option
+#if !defined(BOARD_HAS_PSRAM) || !defined(CONFIG_SPIRAM_MODE_OCT)
+#error "Please select PSRAM: OPI PSRAM"
+#endif
 
 #define DEV_DEVICE_PINS
 
